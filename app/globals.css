@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --color-page: #f0eee9;
+  --color-card: oklch(25% 0.08 280);
+  --color-card-light: oklch(29% 0.08 280);
+  --color-accent: oklch(65% 0.22 25);
+  --color-accent-2: oklch(85% 0.18 95);
+}
+
+@theme inline {
+  --color-page: var(--color-page);
+  --color-card: var(--color-card);
+  --color-card-light: var(--color-card-light);
+  --color-accent: var(--color-accent);
+  --color-accent-2: var(--color-accent-2);
+  --font-sans: var(--font-poppins);
+}
+
+body {
+  background: var(--color-page);
+  font-family: var(--font-poppins), system-ui, sans-serif;
+}
